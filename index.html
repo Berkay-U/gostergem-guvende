@@ -1,0 +1,1061 @@
+<!DOCTYPE html><html lang="tr" class="scroll-smooth"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>GÖSTERGEM GÜVENDE — Tehlikeli Madde Lojistiği | ADR &amp; IMDG</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'forest-deep': '#0E3B26',
+        'on-forest-deep': '#FFFFFF',
+        'obsidian': '#0F1412',
+        'on-obsidian': '#DFE4DE',
+        'obsidian-panel': '#181D1A',
+        'on-obsidian-panel': '#E5EBE5',
+        'lime-signal': '#8CE628',
+        'on-lime-signal': '#0E2000',
+        'lime-tint': '#D1FFA1',
+        'on-lime-tint': '#1C3700',
+        'success': '#15803D',
+        'on-success': '#FFFFFF',
+        'light-primary': '#002414',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#0E3B26',
+        'light-on-primary-container': '#BEEECF',
+        'light-secondary': '#3B6A00',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#9CF73B',
+        'light-on-secondary-container': '#1C3700',
+        'light-error': '#BF0715',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000B',
+        'light-warning': '#904D00',
+        'light-on-warning': '#FFFFFF',
+        'light-warning-container': '#FFDCC3',
+        'light-on-warning-container': '#2F1500',
+        'light-surface': '#F6FBF5',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F0F5EF',
+        'light-surface-container': '#EAEFEA',
+        'light-surface-container-high': '#E5E9E4',
+        'light-on-surface': '#181D1A',
+        'light-on-surface-variant': '#414943',
+        'light-outline': '#717972',
+        'light-outline-variant': '#C1C8C1',
+        'dark-primary': '#A3D1B3',
+        'dark-on-primary': '#0A3823',
+        'dark-primary-container': '#0E3B26',
+        'dark-on-primary-container': '#BEEECF',
+        'dark-secondary': '#94EF32',
+        'dark-on-secondary': '#1C3700',
+        'dark-secondary-container': '#79D104',
+        'dark-on-secondary-container': '#0E2000',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000B',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-warning': '#FFB77D',
+        'dark-on-warning': '#4D2600',
+        'dark-warning-container': '#6E3900',
+        'dark-on-warning-container': '#FFDCC3',
+        'dark-surface': '#0F1412',
+        'dark-surface-container-lowest': '#0A0F0C',
+        'dark-surface-container-low': '#181D1A',
+        'dark-surface-container': '#1C211E',
+        'dark-surface-container-high': '#262B28',
+        'dark-on-surface': '#DFE4DE',
+        'dark-on-surface-variant': '#C1C8C1',
+        'dark-outline': '#8B938C',
+        'dark-outline-variant': '#414943',
+      },
+      borderRadius: {
+        'none': '0px',
+        'sm': '2px',
+        'DEFAULT': '4px',
+        'md': '6px',
+        'lg': '8px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section-sm': '48px',
+        'section-lg': '80px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Red Hat Text"', 'sans-serif'],
+        'headline': ['"Red Hat Text"', 'sans-serif'],
+        'title': ['"Red Hat Text"', 'sans-serif'],
+        'body': ['"Radio Canada Big"', 'sans-serif'],
+        'label': ['"Red Hat Mono"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-xl': ['56px', { lineHeight: '62px', letterSpacing: '-1px', fontWeight: '700' }],
+        'display-xl-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg': ['44px', { lineHeight: '50px', letterSpacing: '-0.75px', fontWeight: '700' }],
+        'display-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['32px', { lineHeight: '38px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'headline-md': ['24px', { lineHeight: '30px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'title-lg': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['18px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.25px', fontWeight: '600' }],
+        'label-mono': ['12px', { lineHeight: '16px', letterSpacing: '0.75px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '280ms',
+        'needle-sweep': '450ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'needle-sweep': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-enter': 'cubic-bezier(0.16, 1, 0.3, 1)',
+        'needle-sweep': 'cubic-bezier(0.22, 1, 0.36, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Red+Hat+Text:wght@500;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Radio+Canada+Big:wght@400;500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Red+Hat+Mono:wght@400;500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after {
+        animation-duration: 0.01ms !important;
+        transition-duration: 0.01ms !important;
+        scroll-behavior: auto !important;
+      }
+    }
+  </style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased selection:bg-lime-signal selection:text-on-lime-signal">
+
+  <div class="min-h-[1024px] flex flex-col" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+    <!-- STICKY MULTILINGUAL TOP NAVIGATION BAR -->
+    <header class="sticky top-0 z-50 bg-obsidian/95 border-b border-dark-outline-variant">
+      <div class="max-w-7xl mx-auto px-gutter-md lg:px-gutter-xl h-20 flex items-center justify-between gap-gutter-md">
+
+        <!-- Custom Brand Logo: Truck + Speedometer -->
+        <a href="#hero" class="flex items-center gap-gutter-sm group focus-visible:outline focus-visible:outline-2 focus-visible:outline-lime-signal rounded-sm">
+          <svg width="48" height="36" viewBox="0 0 64 48" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" class="shrink-0">
+            <!-- Speedometer Arc -->
+            <path d="M10 34 A 22 22 0 0 1 54 34" stroke="#262B28" stroke-width="3.5" stroke-linecap="round"></path>
+            <path d="M10 34 A 22 22 0 0 1 46 16" stroke="#8CE628" stroke-width="3.5" stroke-linecap="round"></path>
+            <!-- Calibrated Tick Marks -->
+            <line x1="12" y1="24" x2="15" y2="25.5" stroke="#DFE4DE" stroke-width="1.5" stroke-linecap="round"></line>
+            <line x1="21" y1="14" x2="22.5" y2="17" stroke="#DFE4DE" stroke-width="1.5" stroke-linecap="round"></line>
+            <line x1="32" y1="10" x2="32" y2="13.5" stroke="#8CE628" stroke-width="2" stroke-linecap="round"></line>
+            <line x1="43" y1="14" x2="41.5" y2="17" stroke="#8CE628" stroke-width="1.5" stroke-linecap="round"></line>
+            <!-- Delivery Truck Silhouette Integrated Inside Dial -->
+            <rect x="16" y="23" width="21" height="12" rx="1.5" fill="#0E3B26" stroke="#8CE628" stroke-width="1.5"></rect>
+            <path d="M37 26H44.5L48 30.5V35H37V26Z" fill="#181D1A" stroke="#DFE4DE" stroke-width="1.5" stroke-linejoin="round"></path>
+            <rect x="39.5" y="28" width="5" height="3" fill="#8CE628"></rect>
+            <!-- Wheels -->
+            <circle cx="22.5" cy="36.5" r="3" fill="#0F1412" stroke="#DFE4DE" stroke-width="1.5"></circle>
+            <circle cx="42.5" cy="36.5" r="3" fill="#0F1412" stroke="#DFE4DE" stroke-width="1.5"></circle>
+            <!-- Speedometer Needle -->
+            <line x1="32" y1="31" x2="44" y2="19" stroke="#8CE628" stroke-width="2" stroke-linecap="round" style="transform-box: fill-box; transform-origin: center;" class="transition-transform duration-needle-sweep ease-needle-sweep group-hover:rotate-12"></line>
+            <circle cx="32" cy="31" r="2" fill="#FFFFFF"></circle>
+          </svg>
+          <div class="flex flex-col">
+            <span data-design-text-token="label-lg" class="font-headline text-label-lg text-on-forest-deep tracking-tight leading-none">GÖSTERGEM GÜVENDE</span>
+            <span data-design-text-token="label-mono" data-i18n="navTagline" class="font-label text-label-mono text-lime-signal uppercase leading-none mt-gutter-xs">ADR &amp; IMDG LOJİSTİK</span>
+          </div>
+        </a>
+
+        <!-- Desktop Navigation Links -->
+        <nav aria-label="Primary" class="hidden lg:flex items-center gap-gutter-lg">
+          <a href="#about" data-i18n="navAbout" class="font-headline text-label-lg text-on-obsidian hover:text-lime-signal transition-colors duration-state-change ease-state-change">Hakkımızda</a>
+          <a href="#services" data-i18n="navServices" class="font-headline text-label-lg text-on-obsidian hover:text-lime-signal transition-colors duration-state-change ease-state-change">Hizmetler</a>
+          <a href="#classes" data-i18n="navClasses" class="font-headline text-label-lg text-on-obsidian hover:text-lime-signal transition-colors duration-state-change ease-state-change">Tehlike Sınıfları</a>
+          <a href="#process" data-i18n="navProcess" class="font-headline text-label-lg text-on-obsidian hover:text-lime-signal transition-colors duration-state-change ease-state-change">Güvenlik Süreci</a>
+          <a href="#contact" data-i18n="navContact" class="font-headline text-label-lg text-on-obsidian hover:text-lime-signal transition-colors duration-state-change ease-state-change">İletişim</a>
+        </nav>
+
+        <!-- Right Cluster: Language Switcher + CTA + Mobile Menu Toggle -->
+        <div class="flex items-center gap-gutter-sm">
+          <!-- Visible Language Switcher -->
+          <div role="group" aria-label="Language switcher" class="inline-flex items-center rounded-full border border-dark-outline-variant bg-obsidian-panel p-gutter-xs">
+            <button type="button" id="lang-tr" onclick="setLanguage(&#39;tr&#39;)" class="px-gutter-sm py-gutter-xs rounded-full font-label text-label-mono transition-colors duration-state-change ease-state-change bg-lime-signal text-on-lime-signal" aria-pressed="true">TR</button>
+            <button type="button" id="lang-en" onclick="setLanguage(&#39;en&#39;)" class="px-gutter-sm py-gutter-xs rounded-full font-label text-label-mono transition-colors duration-state-change ease-state-change text-on-obsidian hover:text-lime-signal" aria-pressed="false">EN</button>
+          </div>
+
+          <!-- Desktop CTA -->
+          <a href="#contact" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="hidden sm:inline-flex items-center justify-center gap-gutter-xs px-gutter-md py-gutter-sm rounded-md bg-lime-signal text-on-lime-signal font-headline text-label-lg transition-transform duration-state-change ease-state-change hover:bg-lime-tint active:scale-[0.98]">
+            <span data-design-text-token="label-lg" data-i18n="navCta">Teklif Al</span>
+          </a>
+
+          <!-- Mobile Drawer Trigger -->
+          <button type="button" id="mobile-menu-btn" onclick="toggleMobileMenu()" aria-label="Menüyü aç" aria-expanded="false" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" class="lg:hidden inline-flex items-center justify-center w-10 h-10 rounded-md border border-dark-outline-variant bg-obsidian-panel text-on-obsidian hover:border-lime-signal">
+            <span id="mobile-menu-icon" class="material-symbols-outlined text-[22px]">menu</span>
+          </button>
+        </div>
+      </div>
+
+      <!-- Mobile Navigation Drawer -->
+      <div id="mobile-menu" hidden class="lg:hidden border-t border-dark-outline-variant bg-obsidian px-gutter-md py-gutter-md">
+        <nav aria-label="Mobile Navigation" class="flex flex-col gap-gutter-sm">
+          <a href="#about" onclick="closeMobileMenu()" data-i18n="navAbout" class="py-gutter-sm font-headline text-label-lg text-on-obsidian border-b border-dark-outline-variant/50">Hakkımızda</a>
+          <a href="#services" onclick="closeMobileMenu()" data-i18n="navServices" class="py-gutter-sm font-headline text-label-lg text-on-obsidian border-b border-dark-outline-variant/50">Hizmetler</a>
+          <a href="#classes" onclick="closeMobileMenu()" data-i18n="navClasses" class="py-gutter-sm font-headline text-label-lg text-on-obsidian border-b border-dark-outline-variant/50">Tehlike Sınıfları</a>
+          <a href="#process" onclick="closeMobileMenu()" data-i18n="navProcess" class="py-gutter-sm font-headline text-label-lg text-on-obsidian border-b border-dark-outline-variant/50">Güvenlik Süreci</a>
+          <a href="#contact" onclick="closeMobileMenu()" data-i18n="navContact" class="py-gutter-sm font-headline text-label-lg text-lime-signal">İletişim &amp; Teklif</a>
+        </nav>
+      </div>
+    </header>
+
+    <main class="flex-1">
+
+      <!-- 1. HERO SECTION -->
+      <section id="hero" class="relative bg-obsidian text-on-obsidian overflow-hidden border-b border-dark-outline-variant">
+        <!-- Full-Bleed Logistics Photography with Directional Dark Scrim -->
+        <div class="absolute inset-0">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrAd5ycmSQ9bN7y-zjMklODm9oVKBWiyCB0p3p79y9BLUoqNo1zHUWF_XPztGZwVynL8Y0df5o4Ad3kMFi6cK8POWlPvCAovGlNVR3edw6ndWY-YdLBoCoUyxnGRnioYYQspkBMouvJOFZVJFyIIIolzn5dzBE8nLV1fTZT8AUSfT8vlqKMPDZzCnLU7AdqxDO8dOhpiTmQiQUk_us6sBly1HTFTP3CfZQiKZKtn0XoaSSu05eJCOTNR" alt="Göstergem Güvende ADR Tehlikeli Madde Taşıma Filosu" class="w-full h-full object-cover object-center">
+          <div class="absolute inset-0 bg-gradient-to-r from-obsidian via-obsidian/90 to-obsidian/45"></div>
+        </div>
+
+        <!-- Subtle Calibrated HUD Corner Brackets -->
+        <div class="relative max-w-7xl mx-auto px-gutter-md lg:px-gutter-xl pt-section-lg pb-section-sm lg:pt-24 lg:pb-16">
+          <div class="max-w-3xl flex flex-col gap-gutter-lg">
+
+            <!-- Telemetry Status Pill -->
+            <div class="inline-flex items-center gap-gutter-sm px-gutter-md py-gutter-xs rounded-sm bg-obsidian-panel/90 border border-dark-outline-variant w-fit">
+              <span data-component-id="badge-dot" data-component-type="badge" data-component-variant="dot" role="status" aria-label="Active telemetry" class="inline-block w-2.5 h-2.5 rounded-full bg-lime-signal"></span>
+              <span data-design-text-token="label-mono" data-i18n="heroBadge" class="font-label text-label-mono uppercase text-lime-signal">
+                7/24 ADR &amp; IMDG FİLO TELEMETRİSİ AKTİF
+              </span>
+            </div>
+
+            <!-- Company Name & Slogan -->
+            <div class="flex flex-col gap-gutter-md">
+              <h1 data-design-text-token="display-xl" class="font-display text-display-xl-mobile lg:text-display-xl text-on-forest-deep text-balance">
+                GÖSTERGEM GÜVENDE
+              </h1>
+              <p data-design-text-token="headline-md" data-i18n="heroSlogan" class="font-headline text-headline-md text-lime-signal text-balance">
+                “Güvenliğin göstergesi, doğru rotanın başlangıcı.”
+              </p>
+              <p data-design-text-token="body-lg" data-i18n="heroDesc" class="text-body-md lg:text-body-lg text-on-obsidian max-w-prose text-pretty">
+                Sertifikalı ADR karayolu filomuz ve IMDG denizyolu operasyonlarımızla Sınıf 3, Sınıf 8 ve Sınıf 9 tehlikeli maddeleri sıfır taviz, tam mevzuat uyumu ve anlık hız göstergesi takibiyle taşıyoruz.
+              </p>
+            </div>
+
+            <!-- Action Cluster -->
+            <div class="flex flex-wrap items-center gap-gutter-md pt-gutter-xs">
+              <a href="#contact" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-gutter-md rounded-md bg-lime-signal text-on-lime-signal font-headline text-label-lg transition-transform duration-state-change ease-state-change hover:bg-lime-tint active:scale-[0.98]">
+                <span data-design-text-token="label-lg" data-i18n="heroPrimaryCta">Taşıma Teklifi Al</span>
+                <span class="material-symbols-outlined text-[18px]" aria-hidden="true">arrow_forward</span>
+              </a>
+
+              <a href="#services" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-gutter-md rounded-md border border-lime-signal/40 bg-obsidian-panel/90 text-on-obsidian-panel font-headline text-label-lg transition-colors duration-state-change ease-state-change hover:border-lime-signal hover:bg-forest-deep">
+                <span data-design-text-token="label-lg" data-i18n="heroSecondaryCta">ADR &amp; IMDG Hizmetleri</span>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Bottom Telemetry Strip -->
+        <div class="relative border-t border-dark-outline-variant bg-obsidian-panel/90">
+          <div class="max-w-7xl mx-auto px-gutter-md lg:px-gutter-xl grid grid-cols-2 lg:grid-cols-4 divide-y lg:divide-y-0 lg:divide-x divide-dark-outline-variant">
+            <div class="py-gutter-md lg:pr-gutter-lg flex flex-col gap-gutter-xs">
+              <span data-design-text-token="headline-md" class="font-headline text-headline-md text-lime-signal tabular-nums">99.8%</span>
+              <span data-design-text-token="label-mono" data-i18n="kpi1" class="font-label text-label-mono text-dark-on-surface-variant uppercase">Sıfır Kaza &amp; Zamanında Teslimat</span>
+            </div>
+            <div class="py-gutter-md pl-gutter-md lg:px-gutter-lg flex flex-col gap-gutter-xs">
+              <span data-design-text-token="headline-md" class="font-headline text-headline-md text-on-forest-deep tabular-nums">ADR + IMDG</span>
+              <span data-design-text-token="label-mono" data-i18n="kpi2" class="font-label text-label-mono text-dark-on-surface-variant uppercase">Karayolu &amp; Denizyolu Yetkisi</span>
+            </div>
+            <div class="py-gutter-md lg:px-gutter-lg flex flex-col gap-gutter-xs">
+              <span data-design-text-token="headline-md" class="font-headline text-headline-md text-on-forest-deep tabular-nums">SINIF 3 · 8 · 9</span>
+              <span data-design-text-token="label-mono" data-i18n="kpi3" class="font-label text-label-mono text-dark-on-surface-variant uppercase">Uzman Tehlikeli Madde Kapsamı</span>
+            </div>
+            <div class="py-gutter-md pl-gutter-md lg:pl-gutter-lg flex flex-col gap-gutter-xs">
+              <span data-design-text-token="headline-md" class="font-headline text-headline-md text-lime-signal tabular-nums">7/24 GPS</span>
+              <span data-design-text-token="label-mono" data-i18n="kpi4" class="font-label text-label-mono text-dark-on-surface-variant uppercase">Dijital Takograf &amp; Hız İzleme</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 2. ABOUT US SECTION -->
+      <section id="about" class="bg-light-surface border-b border-light-outline-variant py-section-sm lg:py-section-lg">
+        <div class="max-w-7xl mx-auto px-gutter-md lg:px-gutter-xl grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-start">
+
+          <div class="lg:col-span-6 flex flex-col gap-gutter-md">
+            <span data-design-text-token="label-mono" data-i18n="aboutEyebrow" class="font-label text-label-mono uppercase text-light-secondary">KURUMSAL KİMLİK // HAKKIMIZDA</span>
+            <h2 data-design-text-token="display-lg" data-i18n="aboutTitle" class="font-display text-display-lg-mobile lg:text-display-lg text-light-on-surface text-balance">
+              Tehlikeli Madde Taşımacılığında Ölçülebilir Güvenlik
+            </h2>
+            <p data-design-text-token="body-lg" data-i18n="aboutP1" class="text-body-md lg:text-body-lg text-light-on-surface-variant max-w-prose text-pretty">
+              İstanbul Ümraniye merkezli GÖSTERGEM GÜVENDE, kimya, enerji ve ağır sanayi sektörlerinin yüksek riskli yüklerini uluslararası ADR ve IMDG standartlarında taşıyan uzman bir lojistik kuruluşudur.
+            </p>
+            <p data-design-text-token="body-md" data-i18n="aboutP2" class="text-body-md text-light-on-surface-variant max-w-prose text-pretty">
+              Adımızı taşıdığımız “gösterge” disipliniyle filomuzdaki her aracın hız, fren basıncı, tank sıcaklığı ve rota sapma verilerini merkezimizden anlık olarak denetliyor; SRC-5 belgeli sürücülerimiz ve TMGD danışmanlarımızla güvenli sevkiyatı garanti altına alıyoruz.
+            </p>
+          </div>
+
+          <!-- Right 2x2 Credential Matrix -->
+          <div class="lg:col-span-6 grid grid-cols-1 sm:grid-cols-2 border border-light-outline-variant rounded-md overflow-hidden bg-light-surface-container-lowest">
+            <div class="p-gutter-lg border-b sm:border-r border-light-outline-variant flex flex-col gap-gutter-sm">
+              <span class="material-symbols-outlined text-light-primary text-[28px]" aria-hidden="true">verified_user</span>
+              <h3 data-design-text-token="title-lg" data-i18n="cred1Title" class="font-title text-title-lg text-light-on-surface">SRC-5 &amp; ADR Yetkisi</h3>
+              <p data-design-text-token="body-sm" data-i18n="cred1Desc" class="text-body-sm text-light-on-surface-variant">Tüm sürücülerimiz güncel SRC-5 tehlikeli madde taşıma sertifikasına ve ileri sürüş eğitimine sahiptir.</p>
+            </div>
+            <div class="p-gutter-lg border-b border-light-outline-variant flex flex-col gap-gutter-sm">
+              <span class="material-symbols-outlined text-light-primary text-[28px]" aria-hidden="true">speed</span>
+              <h3 data-design-text-token="title-lg" data-i18n="cred2Title" class="font-title text-title-lg text-light-on-surface">Anlık Gösterge Telemetrisi</h3>
+              <p data-design-text-token="body-sm" data-i18n="cred2Desc" class="text-body-sm text-light-on-surface-variant">Dijital takograf, hız limitörü ve tank sensörleri 7/24 operasyon merkezimizden izlenir.</p>
+            </div>
+            <div class="p-gutter-lg border-b sm:border-b-0 sm:border-r border-light-outline-variant flex flex-col gap-gutter-sm">
+              <span class="material-symbols-outlined text-light-primary text-[28px]" aria-hidden="true">fact_check</span>
+              <h3 data-design-text-token="title-lg" data-i18n="cred3Title" class="font-title text-title-lg text-light-on-surface">TMGD / DGSA Denetimi</h3>
+              <p data-design-text-token="body-sm" data-i18n="cred3Desc" class="text-body-sm text-light-on-surface-variant">Her sevkiyat öncesi Tehlikeli Madde Güvenlik Danışmanı tarafından MSDS ve evrak onayı alınır.</p>
+            </div>
+            <div class="p-gutter-lg flex flex-col gap-gutter-sm">
+              <span class="material-symbols-outlined text-light-primary text-[28px]" aria-hidden="true">shield</span>
+              <h3 data-design-text-token="title-lg" data-i18n="cred4Title" class="font-title text-title-lg text-light-on-surface">ISO 9001 &amp; 45001</h3>
+              <p data-design-text-token="body-sm" data-i18n="cred4Desc" class="text-body-sm text-light-on-surface-variant">Kalite yönetimi ve iş sağlığı güvenliği süreçlerimiz uluslararası standartlarla belgelendirilmiştir.</p>
+            </div>
+          </div>
+
+        </div>
+      </section>
+
+      <!-- 3 & 4. CORE SERVICES: ADR (PRIMARY) & IMDG (SECONDARY) -->
+      <section id="services" class="bg-light-surface-container-lowest border-b border-light-outline-variant py-section-sm lg:py-section-lg">
+        <div class="max-w-7xl mx-auto px-gutter-md lg:px-gutter-xl flex flex-col gap-gutter-xl">
+
+          <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-gutter-md border-b border-light-outline-variant pb-gutter-lg">
+            <div class="flex flex-col gap-gutter-xs max-w-2xl">
+              <span data-design-text-token="label-mono" data-i18n="servicesEyebrow" class="font-label text-label-mono uppercase text-light-secondary">OPERASYONEL HİZMETLER // ADR &amp; IMDG</span>
+              <h2 data-design-text-token="display-lg" data-i18n="servicesTitle" class="font-display text-display-lg-mobile lg:text-display-lg text-light-on-surface text-balance">
+                Karayolu ve Denizyolu Tehlikeli Madde Lojistiği
+              </h2>
+            </div>
+            <span data-design-text-token="label-mono" data-i18n="servicesCode" class="font-label text-label-mono text-light-on-surface-variant uppercase">
+              UNECE ADR 2025 // IMO IMDG CODE
+            </span>
+          </div>
+
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-lg items-stretch">
+
+            <!-- 3. PRIMARY SERVICE: ADR ROAD TRANSPORT (7 columns) -->
+            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="lg:col-span-7 flex flex-col justify-between bg-light-surface border-2 border-light-primary rounded-md overflow-hidden">
+              <div>
+                <div class="aspect-[16/9] w-full overflow-hidden bg-obsidian relative">
+                  <img src="https://lh3.googleusercontent.com/aida/ALJJyrBhJFNX4NvmGVjQXruWpvG1RiZwNXnwwOPgHYDugLovDICEuJ4rmjArTsawDOBDnpbWPXQCeaTCyBoscfny6k0H51eop23F6OJilppPjjZXJVh3CC_N-qB9cOTHUsSgNl1QOIjXo0PCG4MI9a7BPxdOWY_X6J1V6lCEQHKsoBii8qQLMhQB2MSpuZbosVcWqQHDv65rASlqUNG_BLAIdGIPHFJOz2YLNAel5jIz7uq9nA3OE5DGa-Tr79qbwQ" alt="ADR Karayolu Tehlikeli Madde Taşımacılığı" class="w-full h-full object-cover">
+                  <div class="absolute top-gutter-md left-gutter-md">
+                    <span data-component-id="badge-numeric" data-component-type="badge" data-component-variant="status" role="status" class="inline-flex items-center gap-gutter-xs px-gutter-sm py-gutter-xs rounded-sm bg-lime-signal text-on-lime-signal font-label text-label-mono uppercase">
+                      <span data-design-text-token="label-mono" data-i18n="adrBadge">BİRİNCİL HİZMET // ADR KARAYOLU</span>
+                    </span>
+                  </div>
+                </div>
+
+                <div class="p-gutter-lg lg:p-gutter-xl flex flex-col gap-gutter-md">
+                  <div class="flex flex-col gap-gutter-xs">
+                    <h3 data-design-text-token="headline-lg" data-i18n="adrTitle" class="font-headline text-headline-md lg:text-headline-lg text-light-on-surface">
+                      ADR Tehlikeli Madde Karayolu Taşımacılığı
+                    </h3>
+                    <p data-design-text-token="body-md" data-i18n="adrDesc" class="text-body-md text-light-on-surface-variant text-pretty">
+                      Yurt içi ve Avrupa koridorlarında ADR tip onaylı tanker, tenteli ve kapalı kasa araçlarımızla yüksek güvenlikli karayolu taşımacılığı sunuyoruz. Her araçta ATEX uyumlu topraklama, acil durum müdahale kiti ve dijital hız/basınç telemetrisi standarttır.
+                    </p>
+                  </div>
+
+                  <ul class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-sm pt-gutter-sm border-t border-light-outline-variant">
+                    <li class="flex items-center gap-gutter-xs text-body-sm text-light-on-surface">
+                      <span class="material-symbols-outlined text-light-secondary text-[18px]" aria-hidden="true">check_circle</span>
+                      <span data-i18n="adrFeat1">ADR Tip Onaylı Tanker &amp; Kasa Filosu</span>
+                    </li>
+                    <li class="flex items-center gap-gutter-xs text-body-sm text-light-on-surface">
+                      <span class="material-symbols-outlined text-light-secondary text-[18px]" aria-hidden="true">check_circle</span>
+                      <span data-i18n="adrFeat2">Tünel Kısıtlama &amp; Rota Risk Analizi</span>
+                    </li>
+                    <li class="flex items-center gap-gutter-xs text-body-sm text-light-on-surface">
+                      <span class="material-symbols-outlined text-light-secondary text-[18px]" aria-hidden="true">check_circle</span>
+                      <span data-i18n="adrFeat3">ATEX Topraklama &amp; Sızıntı Sensörleri</span>
+                    </li>
+                    <li class="flex items-center gap-gutter-xs text-body-sm text-light-on-surface">
+                      <span class="material-symbols-outlined text-light-secondary text-[18px]" aria-hidden="true">check_circle</span>
+                      <span data-i18n="adrFeat4">7/24 Canlı Takograf &amp; Konum Paylaşımı</span>
+                    </li>
+                  </ul>
+                </div>
+              </div>
+
+              <footer class="px-gutter-lg lg:px-gutter-xl py-gutter-md bg-light-surface-container-low border-t border-light-outline-variant flex items-center justify-between">
+                <span data-design-text-token="label-mono" class="font-label text-label-mono text-light-on-surface-variant">UNECE ADR // SRC-5</span>
+                <a href="#contact" class="inline-flex items-center gap-gutter-xs font-headline text-label-lg text-light-primary hover:underline">
+                  <span data-i18n="adrCta">ADR Teklifi İste</span>
+                  <span class="material-symbols-outlined text-[18px]" aria-hidden="true">arrow_forward</span>
+                </a>
+              </footer>
+            </article>
+
+            <!-- 4. SECONDARY SERVICE: IMDG MARITIME TRANSPORT (5 columns) -->
+            <article data-component-id="card-outlined-secondary" data-component-type="card" data-component-variant="outlined" class="lg:col-span-5 flex flex-col justify-between bg-light-surface border border-light-outline-variant rounded-md overflow-hidden">
+              <div>
+                <div class="aspect-[16/9] w-full overflow-hidden bg-obsidian relative">
+                  <img src="https://lh3.googleusercontent.com/aida/ALJJyrAcE-koYUZpinfEg2yQADIoQ-FnI1Sz4B8eyu2ZZ2aI-XHUPt6x4fUMIExhCZ-EVvYciMs85iuco1zxcsRS9fmTTNsW35mUW9ePU0GNhV4ZarX35RgiJujZ0PPv0vFuuknruCJMEDCIP_pSAIAixeIcH4iXG7qOpB3Dsfc0UyQgp5JB0GRnTlXAOkf-yLL7FvOYQhp1SOthgCtbgOY2J7aJf87C7TkKLbVN2bt6yr-vK9knQUr3MzR2BckG8LA" alt="IMDG Denizyolu Tehlikeli Madde Taşımacılığı" class="w-full h-full object-cover">
+                  <div class="absolute top-gutter-md left-gutter-md">
+                    <span data-component-id="badge-numeric" data-component-type="badge" data-component-variant="status" role="status" class="inline-flex items-center gap-gutter-xs px-gutter-sm py-gutter-xs rounded-sm bg-forest-deep text-on-forest-deep font-label text-label-mono uppercase">
+                      <span data-design-text-token="label-mono" data-i18n="imdgBadge">İKİNCİL HİZMET // IMDG DENİZYOLU</span>
+                    </span>
+                  </div>
+                </div>
+
+                <div class="p-gutter-lg flex flex-col gap-gutter-md">
+                  <div class="flex flex-col gap-gutter-xs">
+                    <h3 data-design-text-token="headline-md" data-i18n="imdgTitle" class="font-headline text-headline-md text-light-on-surface">
+                      IMDG Denizyolu Tehlikeli Madde Taşımacılığı
+                    </h3>
+                    <p data-design-text-token="body-md" data-i18n="imdgDesc" class="text-body-md text-light-on-surface-variant text-pretty">
+                      Uluslararası limanlar arası ISO tank konteyner, FCL ve LCL tehlikeli yük sevkiyatlarında IMO IMDG Kodu’na tam uyumlu denizyolu ve multimodal taşıma koordinasyonu sağlıyoruz.
+                    </p>
+                  </div>
+
+                  <ul class="flex flex-col gap-gutter-sm pt-gutter-sm border-t border-light-outline-variant">
+                    <li class="flex items-center gap-gutter-xs text-body-sm text-light-on-surface">
+                      <span class="material-symbols-outlined text-light-primary text-[18px]" aria-hidden="true">anchor</span>
+                      <span data-i18n="imdgFeat1">ISO Tank &amp; IMO Tip Konteyner Operasyonu</span>
+                    </li>
+                    <li class="flex items-center gap-gutter-xs text-body-sm text-light-on-surface">
+                      <span class="material-symbols-outlined text-light-primary text-[18px]" aria-hidden="true">description</span>
+                      <span data-i18n="imdgFeat2">IMDG Deklarasyonu &amp; Liman İzin Yönetimi</span>
+                    </li>
+                    <li class="flex items-center gap-gutter-xs text-body-sm text-light-on-surface">
+                      <span class="material-symbols-outlined text-light-primary text-[18px]" aria-hidden="true">inventory_2</span>
+                      <span data-i18n="imdgFeat3">Ayrıştırma (Segregation) &amp; Lashing Güvenliği</span>
+                    </li>
+                  </ul>
+                </div>
+              </div>
+
+              <footer class="px-gutter-lg py-gutter-md bg-light-surface-container-low border-t border-light-outline-variant flex items-center justify-between">
+                <span data-design-text-token="label-mono" class="font-label text-label-mono text-light-on-surface-variant">IMO IMDG // ISO TANK</span>
+                <a href="#contact" class="inline-flex items-center gap-gutter-xs font-headline text-label-lg text-light-primary hover:underline">
+                  <span data-i18n="imdgCta">IMDG Bilgi Al</span>
+                  <span class="material-symbols-outlined text-[18px]" aria-hidden="true">arrow_forward</span>
+                </a>
+              </footer>
+            </article>
+
+          </div>
+        </div>
+      </section>
+
+      <!-- 5. DANGEROUS GOODS CLASSES: CLASS 3, CLASS 8, CLASS 9 -->
+      <section id="classes" class="bg-obsidian text-on-obsidian border-b border-dark-outline-variant py-section-sm lg:py-section-lg">
+        <div class="max-w-7xl mx-auto px-gutter-md lg:px-gutter-xl flex flex-col gap-gutter-xl">
+
+          <div class="flex flex-col gap-gutter-xs max-w-2xl">
+            <span data-design-text-token="label-mono" data-i18n="classesEyebrow" class="font-label text-label-mono uppercase text-lime-signal">TEHLİKE SINIFLARI // UN SINIFLANDIRMASI</span>
+            <h2 data-design-text-token="display-lg" data-i18n="classesTitle" class="font-display text-display-lg-mobile lg:text-display-lg text-on-forest-deep text-balance">
+              Uzmanlık Alanımızdaki Tehlikeli Madde Sınıfları
+            </h2>
+            <p data-design-text-token="body-md" data-i18n="classesSubtitle" class="text-body-md text-dark-on-surface-variant">
+              Her tehlike sınıfı için özel donanımlı araçlar, uygun ambalajlama ve sınıf bazlı acil müdahale protokolleri uyguluyoruz.
+            </p>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-gutter-lg items-stretch">
+
+            <!-- CLASS 3: FLAMMABLE LIQUIDS -->
+            <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="h-full flex flex-col justify-between bg-obsidian-panel border border-dark-outline-variant rounded-md p-gutter-lg gap-gutter-lg">
+              <div class="flex flex-col gap-gutter-md">
+                <div class="flex items-center justify-between">
+                  <!-- Class 3 ADR Diamond Placard SVG -->
+                  <svg width="52" height="52" viewBox="0 0 52 52" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                    <rect x="26" y="3" width="32.5" height="32.5" transform="rotate(45 26 3)" fill="#BF0715" stroke="#FFFFFF" stroke-width="2"></rect>
+                    <path d="M26 14C26 14 29.5 18.2 29.5 21.2C29.5 23.1 27.9 24.5 26 24.5C24.1 24.5 22.5 23.1 22.5 21.2C22.5 19.6 23.5 18 24.2 17.2C24.2 17.2 24.5 19 25.5 19.5C25.5 17.5 26 14 26 14Z" fill="#FFFFFF"></path>
+                    <text x="26" y="37" text-anchor="middle" fill="#FFFFFF" font-family="Red Hat Mono, monospace" font-size="9" font-weight="700">3</text>
+                  </svg>
+                  <span data-design-text-token="label-mono" class="px-gutter-sm py-gutter-xs rounded-sm bg-dark-error-container text-dark-on-error-container font-label text-label-mono uppercase">CLASS 3</span>
+                </div>
+
+                <div class="flex flex-col gap-gutter-xs">
+                  <h3 data-design-text-token="title-lg" data-i18n="c3Title" class="font-title text-title-lg text-on-forest-deep">Sınıf 3: Yanıcı Sıvılar</h3>
+                  <p data-design-text-token="body-md" data-i18n="c3Desc" class="text-body-md text-dark-on-surface-variant text-pretty">
+                    Akaryakıt türevleri, solventler, boyalar, alkoller ve düşük parlama noktalı endüstriyel sıvıların statik elektrik topraklamalı, ATEX sertifikalı tanker ve araçlarla sevkiyatı.
+                  </p>
+                </div>
+              </div>
+
+              <footer class="pt-gutter-md border-t border-dark-outline-variant flex items-center justify-between">
+                <span data-design-text-token="label-mono" class="font-label text-label-mono text-dark-on-surface-variant">UN 1203 · UN 1263 · UN 1993</span>
+                <span class="material-symbols-outlined text-lime-signal text-[20px]" aria-hidden="true">local_fire_department</span>
+              </footer>
+            </article>
+
+            <!-- CLASS 8: CORROSIVE SUBSTANCES -->
+            <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="h-full flex flex-col justify-between bg-obsidian-panel border border-dark-outline-variant rounded-md p-gutter-lg gap-gutter-lg">
+              <div class="flex flex-col gap-gutter-md">
+                <div class="flex items-center justify-between">
+                  <!-- Class 8 ADR Diamond Placard SVG -->
+                  <svg width="52" height="52" viewBox="0 0 52 52" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                    <path d="M26 3L49 26H3L26 3Z" fill="#FFFFFF"></path>
+                    <path d="M3 26H49L26 49L3 26Z" fill="#181D1A"></path>
+                    <rect x="26" y="3" width="32.5" height="32.5" transform="rotate(45 26 3)" stroke="#FFFFFF" stroke-width="2"></rect>
+                    <rect x="17" y="19" width="7" height="3" rx="1" fill="#181D1A"></rect>
+                    <rect x="28" y="19" width="7" height="3" rx="1" fill="#181D1A"></rect>
+                    <text x="26" y="39" text-anchor="middle" fill="#FFFFFF" font-family="Red Hat Mono, monospace" font-size="9" font-weight="700">8</text>
+                  </svg>
+                  <span data-design-text-token="label-mono" class="px-gutter-sm py-gutter-xs rounded-sm bg-dark-warning-container text-dark-on-warning-container font-label text-label-mono uppercase">CLASS 8</span>
+                </div>
+
+                <div class="flex flex-col gap-gutter-xs">
+                  <h3 data-design-text-token="title-lg" data-i18n="c8Title" class="font-title text-title-lg text-on-forest-deep">Sınıf 8: Aşındırıcı Maddeler</h3>
+                  <p data-design-text-token="body-md" data-i18n="c8Desc" class="text-body-md text-dark-on-surface-variant text-pretty">
+                    Asitler, bazlar, kostik çözeltiler ve aşındırıcı endüstriyel kimyasalların korozyona dayanıklı özel kaplamalı ISO tanklar ve sızdırmaz muhafaza sistemleriyle taşınması.
+                  </p>
+                </div>
+              </div>
+
+              <footer class="pt-gutter-md border-t border-dark-outline-variant flex items-center justify-between">
+                <span data-design-text-token="label-mono" class="font-label text-label-mono text-dark-on-surface-variant">UN 1789 · UN 1824 · UN 1830</span>
+                <span class="material-symbols-outlined text-lime-signal text-[20px]" aria-hidden="true">science</span>
+              </footer>
+            </article>
+
+            <!-- CLASS 9: MISCELLANEOUS DANGEROUS GOODS -->
+            <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="h-full flex flex-col justify-between bg-obsidian-panel border border-dark-outline-variant rounded-md p-gutter-lg gap-gutter-lg">
+              <div class="flex flex-col gap-gutter-md">
+                <div class="flex items-center justify-between">
+                  <!-- Class 9 ADR Diamond Placard SVG -->
+                  <svg width="52" height="52" viewBox="0 0 52 52" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                    <rect x="26" y="3" width="32.5" height="32.5" transform="rotate(45 26 3)" fill="#FFFFFF" stroke="#DFE4DE" stroke-width="2"></rect>
+                    <path d="M16 20V14M20 24V10M24 25V7M28 25V7M32 24V10M36 20V14" stroke="#181D1A" stroke-width="2"></path>
+                    <text x="26" y="39" text-anchor="middle" fill="#181D1A" font-family="Red Hat Mono, monospace" font-size="9" font-weight="700">9</text>
+                  </svg>
+                  <span data-design-text-token="label-mono" class="px-gutter-sm py-gutter-xs rounded-sm bg-forest-deep text-lime-signal font-label text-label-mono uppercase">CLASS 9</span>
+                </div>
+
+                <div class="flex flex-col gap-gutter-xs">
+                  <h3 data-design-text-token="title-lg" data-i18n="c9Title" class="font-title text-title-lg text-on-forest-deep">Sınıf 9: Muhtelif Tehlikeli Maddeler</h3>
+                  <p data-design-text-token="body-md" data-i18n="c9Desc" class="text-body-md text-dark-on-surface-variant text-pretty">
+                    Lityum-iyon batarya modülleri, çevreye zararlı katı/sıvı maddeler ve yüksek sıcaklıklı yüklerin ısı sensörlü, darbe izlemeli ve ayrıştırılmış yükleme düzeniyle nakliyesi.
+                  </p>
+                </div>
+              </div>
+
+              <footer class="pt-gutter-md border-t border-dark-outline-variant flex items-center justify-between">
+                <span data-design-text-token="label-mono" class="font-label text-label-mono text-dark-on-surface-variant">UN 3077 · UN 3082 · UN 3480</span>
+                <span class="material-symbols-outlined text-lime-signal text-[20px]" aria-hidden="true">battery_charging_full</span>
+              </footer>
+            </article>
+
+          </div>
+        </div>
+      </section>
+
+      <!-- 6. SAFETY AND TRANSPORTATION PROCESS -->
+      <section id="process" class="bg-light-surface-container-low border-b border-light-outline-variant py-section-sm lg:py-section-lg">
+        <div class="max-w-7xl mx-auto px-gutter-md lg:px-gutter-xl grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-center">
+
+          <!-- Left Documentary Safety Image -->
+          <div class="lg:col-span-5 flex flex-col gap-gutter-md">
+            <div class="aspect-[4/3] w-full overflow-hidden rounded-md border border-light-outline-variant bg-obsidian">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrCu8EVjKXqE-6eoQIzBEgWxQpJ8YddkFAy48hzh5GJpPqE8BWBqyf1dzQrycKd2Huw69uwBwIIM2fPwbYgck27KAhhAPv1_8x93KCa5WUR9V8Zt9KkFJZSXFksOksiXOFDPa4uWKfw4TCF-Rg-RnHhggZBfhrDJYruURV6FTRhJXyiKRiJU9TA_qNAs98GJML9VvuP5t-WbaDPrBSfa0QaF6_nyc87I-2p8AVEHtM6oF2k3NLR2nr1SU3gE" alt="Göstergem Güvende ADR Güvenlik Kontrolü" class="w-full h-full object-cover">
+            </div>
+            <div class="p-gutter-md rounded-md bg-forest-deep text-on-forest-deep flex items-center justify-between gap-gutter-md">
+              <div class="flex flex-col gap-gutter-xs">
+                <span data-design-text-token="label-mono" data-i18n="processCalloutTag" class="font-label text-label-mono text-lime-signal uppercase">KALİBRASYON PROTOKOLÜ</span>
+                <span data-design-text-token="body-sm" data-i18n="processCalloutText" class="text-body-sm text-on-forest-deep">Her sefer öncesi 42 maddelik ADR &amp; gösterge kontrolü zorunludur.</span>
+              </div>
+              <span class="material-symbols-outlined text-lime-signal text-[28px] shrink-0" aria-hidden="true">checklist</span>
+            </div>
+          </div>
+
+          <!-- Right 4-Step Process -->
+          <div class="lg:col-span-7 flex flex-col gap-gutter-lg">
+            <div class="flex flex-col gap-gutter-xs">
+              <span data-design-text-token="label-mono" data-i18n="processEyebrow" class="font-label text-label-mono uppercase text-light-secondary">GÜVENLİK VE TAŞIMA SÜRECİ</span>
+              <h2 data-design-text-token="display-lg" data-i18n="processTitle" class="font-display text-display-lg-mobile lg:text-display-lg text-light-on-surface text-balance">
+                4 Aşamalı Sıfır Hata Operasyon Akışı
+              </h2>
+            </div>
+
+            <div class="flex flex-col border-t border-light-outline-variant">
+              <!-- Step 1 -->
+              <div class="py-gutter-md border-b border-light-outline-variant grid grid-cols-12 gap-gutter-md items-start">
+                <span data-design-text-token="label-mono" class="col-span-2 sm:col-span-1 font-label text-label-mono text-light-secondary pt-gutter-xs">01</span>
+                <div class="col-span-10 sm:col-span-11 flex flex-col gap-gutter-xs">
+                  <h3 data-design-text-token="title-lg" data-i18n="step1Title" class="font-title text-title-lg text-light-on-surface">MSDS Analizi ve UN Sınıflandırma</h3>
+                  <p data-design-text-token="body-sm" data-i18n="step1Desc" class="text-body-sm text-light-on-surface-variant">Güvenlik Bilgi Formu (MSDS) incelenir, UN numarası, paketleme grubu ve ADR/IMDG taşıma sınıfı TMGD uzmanımızca doğrulanır.</p>
+                </div>
+              </div>
+              <!-- Step 2 -->
+              <div class="py-gutter-md border-b border-light-outline-variant grid grid-cols-12 gap-gutter-md items-start">
+                <span data-design-text-token="label-mono" class="col-span-2 sm:col-span-1 font-label text-label-mono text-light-secondary pt-gutter-xs">02</span>
+                <div class="col-span-10 sm:col-span-11 flex flex-col gap-gutter-xs">
+                  <h3 data-design-text-token="title-lg" data-i18n="step2Title" class="font-title text-title-lg text-light-on-surface">Araç, Ekipman ve Gösterge Kalibrasyonu</h3>
+                  <p data-design-text-token="body-sm" data-i18n="step2Desc" class="text-body-sm text-light-on-surface-variant">Turuncu ikaz plakaları, yangın söndürücüler, ATEX topraklama kabloları, hız göstergesi ve dijital takograf sefer öncesi test edilir.</p>
+                </div>
+              </div>
+              <!-- Step 3 -->
+              <div class="py-gutter-md border-b border-light-outline-variant grid grid-cols-12 gap-gutter-md items-start">
+                <span data-design-text-token="label-mono" class="col-span-2 sm:col-span-1 font-label text-label-mono text-light-secondary pt-gutter-xs">03</span>
+                <div class="col-span-10 sm:col-span-11 flex flex-col gap-gutter-xs">
+                  <h3 data-design-text-token="title-lg" data-i18n="step3Title" class="font-title text-title-lg text-light-on-surface">Onaylı Rota ve Canlı Telemetri Takibi</h3>
+                  <p data-design-text-token="body-sm" data-i18n="step3Desc" class="text-body-sm text-light-on-surface-variant">Tünel ve yerleşim yeri kısıtlamalarına uygun rota tanımlanır; hız, sıcaklık ve konum verileri operasyon merkezinden anlık izlenir.</p>
+                </div>
+              </div>
+              <!-- Step 4 -->
+              <div class="py-gutter-md border-b border-light-outline-variant grid grid-cols-12 gap-gutter-md items-start">
+                <span data-design-text-token="label-mono" class="col-span-2 sm:col-span-1 font-label text-label-mono text-light-secondary pt-gutter-xs">04</span>
+                <div class="col-span-10 sm:col-span-11 flex flex-col gap-gutter-xs">
+                  <h3 data-design-text-token="title-lg" data-i18n="step4Title" class="font-title text-title-lg text-light-on-surface">Kontrollü Tahliye ve Dijital Arşivleme</h3>
+                  <p data-design-text-token="body-sm" data-i18n="step4Desc" class="text-body-sm text-light-on-surface-variant">Varış noktasında topraklama ve basınç kontrolü sonrası güvenli tahliye tamamlanır; ADR taşıma evrakları dijital olarak teslim edilir.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </section>
+
+      <!-- 7. CONTACT FORM SECTION -->
+      <section id="contact" class="bg-light-surface py-section-sm lg:py-section-lg">
+        <div class="max-w-7xl mx-auto px-gutter-md lg:px-gutter-xl grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-start">
+
+          <!-- Left Corporate Contact Info -->
+          <div class="lg:col-span-5 flex flex-col gap-gutter-lg">
+            <div class="flex flex-col gap-gutter-xs">
+              <span data-design-text-token="label-mono" data-i18n="contactEyebrow" class="font-label text-label-mono uppercase text-light-secondary">OPERASYON MERKEZİ // İLETİŞİM</span>
+              <h2 data-design-text-token="display-lg" data-i18n="contactTitle" class="font-display text-display-lg-mobile lg:text-display-lg text-light-on-surface text-balance">
+                Sevkiyat ve Teklif Talebi Oluşturun
+              </h2>
+              <p data-design-text-token="body-md" data-i18n="contactSubtitle" class="text-body-md text-light-on-surface-variant text-pretty">
+                UN numarası, tehlike sınıfı ve güzergâh bilgilerinizi paylaşın; TMGD ve operasyon ekibimiz 2 saat içinde teknik teklifinizi hazırlasın.
+              </p>
+            </div>
+
+            <div class="flex flex-col gap-gutter-md p-gutter-lg rounded-md bg-light-surface-container-lowest border border-light-outline-variant">
+              <div class="flex items-start gap-gutter-sm">
+                <span class="material-symbols-outlined text-light-primary text-[20px] mt-0.5" aria-hidden="true">location_on</span>
+                <div class="flex flex-col gap-gutter-xs">
+                  <span data-design-text-token="label-lg" data-i18n="contactLocLabel" class="font-headline text-label-lg text-light-on-surface">Merkez Adres</span>
+                  <span data-design-text-token="body-sm" class="text-body-sm text-light-on-surface-variant">75. Yıl Technical Anatolian Vocational High School, Ümraniye, Istanbul, Türkiye</span>
+                </div>
+              </div>
+              <div class="flex items-start gap-gutter-sm pt-gutter-sm border-t border-light-outline-variant">
+                <span class="material-symbols-outlined text-light-primary text-[20px] mt-0.5" aria-hidden="true">mail</span>
+                <div class="flex flex-col gap-gutter-xs">
+                  <span data-design-text-token="label-lg" data-i18n="contactMailLabel" class="font-headline text-label-lg text-light-on-surface">Operasyon E-posta</span>
+                  <span data-design-text-token="body-sm" class="text-body-sm text-light-on-surface-variant">operasyon@gostergemguvende.com.tr</span>
+                </div>
+              </div>
+              <div class="flex items-start gap-gutter-sm pt-gutter-sm border-t border-light-outline-variant">
+                <span class="material-symbols-outlined text-light-primary text-[20px] mt-0.5" aria-hidden="true">call</span>
+                <div class="flex flex-col gap-gutter-xs">
+                  <span data-design-text-token="label-lg" data-i18n="contactPhoneLabel" class="font-headline text-label-lg text-light-on-surface">7/24 Acil &amp; Sevkiyat Hattı</span>
+                  <span data-design-text-token="body-sm" class="text-body-sm text-light-on-surface-variant tabular-nums">+90 (216) 555 01 42</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right Interactive Quote Form -->
+          <div class="lg:col-span-7 bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-lg lg:p-gutter-xl">
+            <form id="quote-form" onsubmit="handleQuoteSubmit(event)" class="flex flex-col gap-gutter-md">
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-md">
+                <label data-component-id="input-field-text" data-component-type="input-field" data-component-variant="text" class="flex flex-col gap-gutter-xs">
+                  <span data-design-text-token="label-lg" data-i18n="formNameLabel" class="font-headline text-label-lg text-light-on-surface">Ad Soyad / Yetkili</span>
+                  <input type="text" required id="input-name" placeholder="Ahmet Yılmaz" class="w-full rounded-DEFAULT border border-light-outline-variant bg-light-surface px-gutter-md py-gutter-sm text-body-md text-light-on-surface placeholder:text-light-on-surface-variant/60 focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+                </label>
+
+                <label data-component-id="input-field-text" data-component-type="input-field" data-component-variant="text" class="flex flex-col gap-gutter-xs">
+                  <span data-design-text-token="label-lg" data-i18n="formCompanyLabel" class="font-headline text-label-lg text-light-on-surface">Firma Adı</span>
+                  <input type="text" required id="input-company" placeholder="Marmara Kimya Sanayi A.Ş." class="w-full rounded-DEFAULT border border-light-outline-variant bg-light-surface px-gutter-md py-gutter-sm text-body-md text-light-on-surface placeholder:text-light-on-surface-variant/60 focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+                </label>
+              </div>
+
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-md">
+                <label data-component-id="input-field-icon" data-component-type="input-field" data-component-variant="with-icon" class="flex flex-col gap-gutter-xs">
+                  <span data-design-text-token="label-lg" data-i18n="formEmailLabel" class="font-headline text-label-lg text-light-on-surface">Kurumsal E-posta</span>
+                  <div class="relative flex items-center">
+                    <span aria-hidden="true" class="material-symbols-outlined absolute left-gutter-md text-light-on-surface-variant text-[18px]">mail</span>
+                    <input type="email" required id="input-email" placeholder="lojistik@firma.com.tr" inputmode="email" class="w-full rounded-DEFAULT border border-light-outline-variant bg-light-surface pl-10 pr-gutter-md py-gutter-sm text-body-md text-light-on-surface placeholder:text-light-on-surface-variant/60 focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+                  </div>
+                </label>
+
+                <label class="flex flex-col gap-gutter-xs">
+                  <span data-design-text-token="label-lg" data-i18n="formServiceLabel" class="font-headline text-label-lg text-light-on-surface">Taşıma Modu &amp; Sınıf</span>
+                  <select id="input-service" class="w-full rounded-DEFAULT border border-light-outline-variant bg-light-surface px-gutter-md py-gutter-sm text-body-md text-light-on-surface focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+                    <option value="adr-c3" data-i18n="optAdr3">ADR Karayolu — Sınıf 3 (Yanıcı Sıvılar)</option>
+                    <option value="adr-c8" data-i18n="optAdr8">ADR Karayolu — Sınıf 8 (Aşındırıcılar)</option>
+                    <option value="adr-c9" data-i18n="optAdr9">ADR Karayolu — Sınıf 9 (Muhtelif)</option>
+                    <option value="imdg" data-i18n="optImdg">IMDG Denizyolu — ISO Tank / Konteyner</option>
+                  </select>
+                </label>
+              </div>
+
+              <label class="flex flex-col gap-gutter-xs">
+                <span data-design-text-token="label-lg" data-i18n="formMessageLabel" class="font-headline text-label-lg text-light-on-surface">Rota, UN Numarası ve Yük Detayı</span>
+                <textarea rows="3" required id="input-message" placeholder="Örn. Gebze -&gt; İzmir, UN 1203, 24 ton tanker sevkiyatı..." class="w-full rounded-DEFAULT border border-light-outline-variant bg-light-surface px-gutter-md py-gutter-sm text-body-md text-light-on-surface placeholder:text-light-on-surface-variant/60 focus:border-light-primary focus:ring-1 focus:ring-light-primary"></textarea>
+              </label>
+
+              <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-gutter-md pt-gutter-xs">
+                <span data-design-text-token="body-sm" data-i18n="formNote" class="text-body-sm text-light-on-surface-variant">Tüm veriler KVKK ve ADR gizlilik protokolü kapsamında işlenir.</span>
+                <button type="submit" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-gutter-md rounded-md bg-light-primary text-light-on-primary font-headline text-label-lg transition-colors duration-state-change ease-state-change hover:bg-light-primary-container focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary shrink-0">
+                  <span data-design-text-token="label-lg" data-i18n="formSubmit">Teklif Talebini Gönder</span>
+                  <span class="material-symbols-outlined text-[18px]" aria-hidden="true">send</span>
+                </button>
+              </div>
+
+              <!-- Submission Confirmation Banner -->
+              <div id="form-success" hidden class="p-gutter-md rounded-DEFAULT bg-light-primary-container text-light-on-primary-container flex items-center gap-gutter-sm">
+                <span class="material-symbols-outlined text-lime-signal" aria-hidden="true">check_circle</span>
+                <span data-design-text-token="body-sm" data-i18n="formSuccess" class="text-body-sm">Talebiniz alındı. Operasyon ve TMGD ekibimiz en kısa sürede sizinle iletişime geçecektir.</span>
+              </div>
+            </form>
+          </div>
+
+        </div>
+      </section>
+
+    </main>
+
+    <!-- 8. FOOTER -->
+    <footer class="bg-forest-deep text-on-forest-deep border-t border-lime-signal/30">
+      <div class="max-w-7xl mx-auto px-gutter-md lg:px-gutter-xl py-section-sm grid grid-cols-1 md:grid-cols-12 gap-gutter-xl">
+
+        <div class="md:col-span-5 flex flex-col gap-gutter-sm">
+          <div class="flex items-center gap-gutter-sm">
+            <svg width="40" height="30" viewBox="0 0 64 48" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+              <path d="M10 34 A 22 22 0 0 1 54 34" stroke="#244F38" stroke-width="3.5" stroke-linecap="round"></path>
+              <path d="M10 34 A 22 22 0 0 1 46 16" stroke="#8CE628" stroke-width="3.5" stroke-linecap="round"></path>
+              <rect x="16" y="23" width="21" height="12" rx="1.5" fill="#0F1412" stroke="#8CE628" stroke-width="1.5"></rect>
+              <path d="M37 26H44.5L48 30.5V35H37V26Z" fill="#181D1A" stroke="#DFE4DE" stroke-width="1.5"></path>
+              <circle cx="22.5" cy="36.5" r="3" fill="#0F1412" stroke="#DFE4DE" stroke-width="1.5"></circle>
+              <circle cx="42.5" cy="36.5" r="3" fill="#0F1412" stroke="#DFE4DE" stroke-width="1.5"></circle>
+              <line x1="32" y1="31" x2="44" y2="19" stroke="#8CE628" stroke-width="2" stroke-linecap="round"></line>
+            </svg>
+            <span data-design-text-token="title-lg" class="font-headline text-title-lg text-on-forest-deep">GÖSTERGEM GÜVENDE</span>
+          </div>
+          <p data-design-text-token="body-sm" data-i18n="footerSlogan" class="text-body-sm text-lime-signal">
+            “Güvenliğin göstergesi, doğru rotanın başlangıcı.”
+          </p>
+          <p data-design-text-token="body-sm" data-i18n="footerDesc" class="text-body-sm text-light-on-primary-container max-w-sm">
+            ADR karayolu ve IMDG denizyolu tehlikeli madde taşımacılığında sertifikalı, telemetri destekli kurumsal lojistik çözümleri.
+          </p>
+        </div>
+
+        <div class="md:col-span-3 flex flex-col gap-gutter-sm">
+          <span data-design-text-token="label-mono" data-i18n="footerNavTitle" class="font-label text-label-mono uppercase text-lime-signal">KURUMSAL</span>
+          <nav aria-label="Footer Navigation" class="flex flex-col gap-gutter-xs">
+            <a href="#about" data-i18n="navAbout" class="text-body-sm text-light-on-primary-container hover:text-on-forest-deep">Hakkımızda</a>
+            <a href="#services" data-i18n="navServices" class="text-body-sm text-light-on-primary-container hover:text-on-forest-deep">Hizmetler (ADR &amp; IMDG)</a>
+            <a href="#classes" data-i18n="navClasses" class="text-body-sm text-light-on-primary-container hover:text-on-forest-deep">Tehlike Sınıfları</a>
+            <a href="#process" data-i18n="navProcess" class="text-body-sm text-light-on-primary-container hover:text-on-forest-deep">Güvenlik Süreci</a>
+            <a href="#contact" data-i18n="navContact" class="text-body-sm text-light-on-primary-container hover:text-on-forest-deep">İletişim</a>
+          </nav>
+        </div>
+
+        <div class="md:col-span-4 flex flex-col gap-gutter-sm">
+          <span data-design-text-token="label-mono" data-i18n="footerInfoTitle" class="font-label text-label-mono uppercase text-lime-signal">MERKEZ OFİS &amp; İLETİŞİM</span>
+          <p data-design-text-token="body-sm" class="text-body-sm text-light-on-primary-container">
+            75. Yıl Technical Anatolian Vocational High School, Ümraniye, Istanbul, Türkiye
+          </p>
+          <p data-design-text-token="body-sm" class="text-body-sm text-light-on-primary-container tabular-nums">
+            +90 (216) 555 01 42 · operasyon@gostergemguvende.com.tr
+          </p>
+          <p data-design-text-token="label-mono" class="font-label text-label-mono text-lime-signal pt-gutter-xs">
+            ADR // IMDG // CLASS 3 · 8 · 9
+          </p>
+        </div>
+
+      </div>
+
+      <div class="border-t border-light-on-primary-container/20 bg-obsidian">
+        <div class="max-w-7xl mx-auto px-gutter-md lg:px-gutter-xl py-gutter-md flex flex-col sm:flex-row items-center justify-between gap-gutter-sm">
+          <span data-design-text-token="body-sm" data-i18n="footerCopy" class="text-body-sm text-dark-on-surface-variant">
+            © 2026 GÖSTERGEM GÜVENDE Tehlikeli Madde Lojistiği. Tüm hakları saklıdır.
+          </span>
+          <span data-design-text-token="label-mono" class="font-label text-label-mono text-dark-on-surface-variant">
+            ÜMRANİYE, İSTANBUL — TÜRKİYE
+          </span>
+        </div>
+      </div>
+    </footer>
+
+  </div>
+
+  <!-- BILINGUAL TRANSLATION & INTERACTION SCRIPT -->
+  <script>
+    const translations = {
+      tr: {
+        navTagline: "ADR & IMDG LOJİSTİK",
+        navAbout: "Hakkımızda",
+        navServices: "Hizmetler",
+        navClasses: "Tehlike Sınıfları",
+        navProcess: "Güvenlik Süreci",
+        navContact: "İletişim",
+        navCta: "Teklif Al",
+        heroBadge: "7/24 ADR & IMDG FİLO TELEMETRİSİ AKTİF",
+        heroSlogan: "“Güvenliğin göstergesi, doğru rotanın başlangıcı.”",
+        heroDesc: "Sertifikalı ADR karayolu filomuz ve IMDG denizyolu operasyonlarımızla Sınıf 3, Sınıf 8 ve Sınıf 9 tehlikeli maddeleri sıfır taviz, tam mevzuat uyumu ve anlık hız göstergesi takibiyle taşıyoruz.",
+        heroPrimaryCta: "Taşıma Teklifi Al",
+        heroSecondaryCta: "ADR & IMDG Hizmetleri",
+        kpi1: "Sıfır Kaza & Zamanında Teslimat",
+        kpi2: "Karayolu & Denizyolu Yetkisi",
+        kpi3: "Uzman Tehlikeli Madde Kapsamı",
+        kpi4: "Dijital Takograf & Hız İzleme",
+        aboutEyebrow: "KURUMSAL KİMLİK // HAKKIMIZDA",
+        aboutTitle: "Tehlikeli Madde Taşımacılığında Ölçülebilir Güvenlik",
+        aboutP1: "İstanbul Ümraniye merkezli GÖSTERGEM GÜVENDE, kimya, enerji ve ağır sanayi sektörlerinin yüksek riskli yüklerini uluslararası ADR ve IMDG standartlarında taşıyan uzman bir lojistik kuruluşudur.",
+        aboutP2: "Adımızı taşıdığımız “gösterge” disipliniyle filomuzdaki her aracın hız, fren basıncı, tank sıcaklığı ve rota sapma verilerini merkezimizden anlık olarak denetliyor; SRC-5 belgeli sürücülerimiz ve TMGD danışmanlarımızla güvenli sevkiyatı garanti altına alıyoruz.",
+        cred1Title: "SRC-5 & ADR Yetkisi",
+        cred1Desc: "Tüm sürücülerimiz güncel SRC-5 tehlikeli madde taşıma sertifikasına ve ileri sürüş eğitimine sahiptir.",
+        cred2Title: "Anlık Gösterge Telemetrisi",
+        cred2Desc: "Dijital takograf, hız limitörü ve tank sensörleri 7/24 operasyon merkezimizden izlenir.",
+        cred3Title: "TMGD / DGSA Denetimi",
+        cred3Desc: "Her sevkiyat öncesi Tehlikeli Madde Güvenlik Danışmanı tarafından MSDS ve evrak onayı alınır.",
+        cred4Title: "ISO 9001 & 45001",
+        cred4Desc: "Kalite yönetimi ve iş sağlığı güvenliği süreçlerimiz uluslararası standartlarla belgelendirilmiştir.",
+        servicesEyebrow: "OPERASYONEL HİZMETLER // ADR & IMDG",
+        servicesTitle: "Karayolu ve Denizyolu Tehlikeli Madde Lojistiği",
+        servicesCode: "UNECE ADR 2025 // IMO IMDG CODE",
+        adrBadge: "BİRİNCİL HİZMET // ADR KARAYOLU",
+        adrTitle: "ADR Tehlikeli Madde Karayolu Taşımacılığı",
+        adrDesc: "Yurt içi ve Avrupa koridorlarında ADR tip onaylı tanker, tenteli ve kapalı kasa araçlarımızla yüksek güvenlikli karayolu taşımacılığı sunuyoruz. Her araçta ATEX uyumlu topraklama, acil durum müdahale kiti ve dijital hız/basınç telemetrisi standarttır.",
+        adrFeat1: "ADR Tip Onaylı Tanker & Kasa Filosu",
+        adrFeat2: "Tünel Kısıtlama & Rota Risk Analizi",
+        adrFeat3: "ATEX Topraklama & Sızıntı Sensörleri",
+        adrFeat4: "7/24 Canlı Takograf & Konum Paylaşımı",
+        adrCta: "ADR Teklifi İste",
+        imdgBadge: "İKİNCİL HİZMET // IMDG DENİZYOLU",
+        imdgTitle: "IMDG Denizyolu Tehlikeli Madde Taşımacılığı",
+        imdgDesc: "Uluslararası limanlar arası ISO tank konteyner, FCL ve LCL tehlikeli yük sevkiyatlarında IMO IMDG Kodu’na tam uyumlu denizyolu ve multimodal taşıma koordinasyonu sağlıyoruz.",
+        imdgFeat1: "ISO Tank & IMO Tip Konteyner Operasyonu",
+        imdgFeat2: "IMDG Deklarasyonu & Liman İzin Yönetimi",
+        imdgFeat3: "Ayrıştırma (Segregation) & Lashing Güvenliği",
+        imdgCta: "IMDG Bilgi Al",
+        classesEyebrow: "TEHLİKE SINIFLARI // UN SINIFLANDIRMASI",
+        classesTitle: "Uzmanlık Alanımızdaki Tehlikeli Madde Sınıfları",
+        classesSubtitle: "Her tehlike sınıfı için özel donanımlı araçlar, uygun ambalajlama ve sınıf bazlı acil müdahale protokolleri uyguluyoruz.",
+        c3Title: "Sınıf 3: Yanıcı Sıvılar",
+        c3Desc: "Akaryakıt türevleri, solventler, boyalar, alkoller ve düşük parlama noktalı endüstriyel sıvıların statik elektrik topraklamalı, ATEX sertifikalı tanker ve araçlarla sevkiyatı.",
+        c8Title: "Sınıf 8: Aşındırıcı Maddeler",
+        c8Desc: "Asitler, bazlar, kostik çözeltiler ve aşındırıcı endüstriyel kimyasalların korozyona dayanıklı özel kaplamalı ISO tanklar ve sızdırmaz muhafaza sistemleriyle taşınması.",
+        c9Title: "Sınıf 9: Muhtelif Tehlikeli Maddeler",
+        c9Desc: "Lityum-iyon batarya modülleri, çevreye zararlı katı/sıvı maddeler ve yüksek sıcaklıklı yüklerin ısı sensörlü, darbe izlemeli ve ayrıştırılmış yükleme düzeniyle nakliyesi.",
+        processEyebrow: "GÜVENLİK VE TAŞIMA SÜRECİ",
+        processTitle: "4 Aşamalı Sıfır Hata Operasyon Akışı",
+        processCalloutTag: "KALİBRASYON PROTOKOLÜ",
+        processCalloutText: "Her sefer öncesi 42 maddelik ADR & gösterge kontrolü zorunludur.",
+        step1Title: "MSDS Analizi ve UN Sınıflandırma",
+        step1Desc: "Güvenlik Bilgi Formu (MSDS) incelenir, UN numarası, paketleme grubu ve ADR/IMDG taşıma sınıfı TMGD uzmanımızca doğrulanır.",
+        step2Title: "Araç, Ekipman ve Gösterge Kalibrasyonu",
+        step2Desc: "Turuncu ikaz plakaları, yangın söndürücüler, ATEX topraklama kabloları, hız göstergesi ve dijital takograf sefer öncesi test edilir.",
+        step3Title: "Onaylı Rota ve Canlı Telemetri Takibi",
+        step3Desc: "Tünel ve yerleşim yeri kısıtlamalarına uygun rota tanımlanır; hız, sıcaklık ve konum verileri operasyon merkezinden anlık izlenir.",
+        step4Title: "Kontrollü Tahliye ve Dijital Arşivleme",
+        step4Desc: "Varış noktasında topraklama ve basınç kontrolü sonrası güvenli tahliye tamamlanır; ADR taşıma evrakları dijital olarak teslim edilir.",
+        contactEyebrow: "OPERASYON MERKEZİ // İLETİŞİM",
+        contactTitle: "Sevkiyat ve Teklif Talebi Oluşturun",
+        contactSubtitle: "UN numarası, tehlike sınıfı ve güzergâh bilgilerinizi paylaşın; TMGD ve operasyon ekibimiz 2 saat içinde teknik teklifinizi hazırlasın.",
+        contactLocLabel: "Merkez Adres",
+        contactMailLabel: "Operasyon E-posta",
+        contactPhoneLabel: "7/24 Acil & Sevkiyat Hattı",
+        formNameLabel: "Ad Soyad / Yetkili",
+        formCompanyLabel: "Firma Adı",
+        formEmailLabel: "Kurumsal E-posta",
+        formServiceLabel: "Taşıma Modu & Sınıf",
+        optAdr3: "ADR Karayolu — Sınıf 3 (Yanıcı Sıvılar)",
+        optAdr8: "ADR Karayolu — Sınıf 8 (Aşındırıcılar)",
+        optAdr9: "ADR Karayolu — Sınıf 9 (Muhtelif)",
+        optImdg: "IMDG Denizyolu — ISO Tank / Konteyner",
+        formMessageLabel: "Rota, UN Numarası ve Yük Detayı",
+        formNote: "Tüm veriler KVKK ve ADR gizlilik protokolü kapsamında işlenir.",
+        formSubmit: "Teklif Talebini Gönder",
+        formSuccess: "Talebiniz alındı. Operasyon ve TMGD ekibimiz en kısa sürede sizinle iletişime geçecektir.",
+        footerSlogan: "“Güvenliğin göstergesi, doğru rotanın başlangıcı.”",
+        footerDesc: "ADR karayolu ve IMDG denizyolu tehlikeli madde taşımacılığında sertifikalı, telemetri destekli kurumsal lojistik çözümleri.",
+        footerNavTitle: "KURUMSAL",
+        footerInfoTitle: "MERKEZ OFİS & İLETİŞİM",
+        footerCopy: "© 2026 GÖSTERGEM GÜVENDE Tehlikeli Madde Lojistiği. Tüm hakları saklıdır."
+      },
+      en: {
+        navTagline: "ADR & IMDG LOGISTICS",
+        navAbout: "About Us",
+        navServices: "Services",
+        navClasses: "Hazard Classes",
+        navProcess: "Safety Process",
+        navContact: "Contact",
+        navCta: "Request Quote",
+        heroBadge: "24/7 ADR & IMDG FLEET TELEMETRY ACTIVE",
+        heroSlogan: "“The gauge of safety, the start of the right route.”",
+        heroDesc: "Through our certified ADR road fleet and IMDG maritime operations, we transport Class 3, Class 8, and Class 9 dangerous goods with zero compromise, full regulatory compliance, and real-time speedometer telemetry.",
+        heroPrimaryCta: "Request Transport Quote",
+        heroSecondaryCta: "Explore ADR & IMDG Services",
+        kpi1: "Zero-Incident & On-Time Delivery",
+        kpi2: "Road & Maritime Certification",
+        kpi3: "Specialized Hazard Scope",
+        kpi4: "Digital Tachograph & Speed Monitoring",
+        aboutEyebrow: "CORPORATE IDENTITY // ABOUT US",
+        aboutTitle: "Measurable Safety in Dangerous Goods Logistics",
+        aboutP1: "Headquartered in Ümraniye, Istanbul, GÖSTERGEM GÜVENDE is a specialized logistics operator transporting high-risk chemical, energy, and industrial cargo under international ADR and IMDG standards.",
+        aboutP2: "Guided by the precision of our 'gauge' philosophy, our dispatch center continuously monitors vehicle speed, brake pressure, tank temperature, and route compliance—backed by SRC-5 certified drivers and DGSA safety advisors.",
+        cred1Title: "SRC-5 & ADR Certified",
+        cred1Desc: "All drivers hold active SRC-5 hazardous materials licenses and complete defensive driving certification.",
+        cred2Title: "Live Gauge Telemetry",
+        cred2Desc: "Digital tachographs, speed limiters, and tank sensors are monitored 24/7 from our operations desk.",
+        cred3Title: "DGSA / TMGD Oversight",
+        cred3Desc: "Every shipment undergoes pre-dispatch MSDS and compliance verification by our Dangerous Goods Safety Advisor.",
+        cred4Title: "ISO 9001 & 45001",
+        cred4Desc: "Our quality management and occupational health & safety protocols are internationally certified.",
+        servicesEyebrow: "OPERATIONAL SERVICES // ADR & IMDG",
+        servicesTitle: "Road & Maritime Dangerous Goods Logistics",
+        servicesCode: "UNECE ADR 2025 // IMO IMDG CODE",
+        adrBadge: "PRIMARY SERVICE // ADR ROAD",
+        adrTitle: "ADR Dangerous Goods Road Transportation",
+        adrDesc: "We deliver high-security domestic and European road transport using ADR type-approved tankers, curtain-siders, and box trucks. Every vehicle is equipped with ATEX grounding, emergency spill kits, and live speed/pressure telemetry.",
+        adrFeat1: "ADR Type-Approved Tanker & Box Fleet",
+        adrFeat2: "Tunnel Restriction & Route Risk Analysis",
+        adrFeat3: "ATEX Grounding & Leak Detection Sensors",
+        adrFeat4: "24/7 Live Tachograph & GPS Sharing",
+        adrCta: "Request ADR Quote",
+        imdgBadge: "SECONDARY SERVICE // IMDG MARITIME",
+        imdgTitle: "IMDG Maritime Dangerous Goods Transportation",
+        imdgDesc: "We coordinate IMO IMDG Code-compliant maritime and multimodal shipments across international ports using ISO tank containers, FCL, and LCL hazardous cargo solutions.",
+        imdgFeat1: "ISO Tank & IMO Container Operations",
+        imdgFeat2: "IMDG Declaration & Port Clearance",
+        imdgFeat3: "Segregation & Certified Lashing Safety",
+        imdgCta: "Inquire About IMDG",
+        classesEyebrow: "HAZARD CLASSES // UN CLASSIFICATION",
+        classesTitle: "Certified Dangerous Goods Classes",
+        classesSubtitle: "We deploy class-specific equipment, certified containment, and dedicated emergency response protocols for every cargo category.",
+        c3Title: "Class 3: Flammable Liquids",
+        c3Desc: "Safe transport of fuels, solvents, coatings, alcohols, and low-flashpoint industrial liquids in static-grounded, ATEX-compliant tankers and vehicles.",
+        c8Title: "Class 8: Corrosive Substances",
+        c8Desc: "Acids, alkalis, caustic solutions, and corrosive industrial chemicals carried in corrosion-resistant lined ISO tanks with sealed containment systems.",
+        c9Title: "Class 9: Miscellaneous Dangerous Goods",
+        c9Desc: "Lithium-ion battery modules, environmentally hazardous substances, and elevated-temperature cargo with thermal monitoring and shock telemetry.",
+        processEyebrow: "SAFETY & TRANSPORT PROCESS",
+        processTitle: "4-Stage Zero-Defect Operational Workflow",
+        processCalloutTag: "CALIBRATION PROTOCOL",
+        processCalloutText: "A 42-point ADR & gauge inspection is mandatory before every dispatch.",
+        step1Title: "MSDS Review & UN Classification",
+        step1Desc: "Safety Data Sheets (MSDS) are audited to verify UN numbers, packing groups, and ADR/IMDG class compatibility.",
+        step2Title: "Vehicle, Gear & Gauge Calibration",
+        step2Desc: "Orange hazard plates, fire extinguishers, ATEX grounding reels, speedometers, and digital tachographs are tested pre-trip.",
+        step3Title: "Approved Routing & Live Telemetry",
+        step3Desc: "Routes are locked to avoid restricted tunnels and urban zones while speed, temperature, and GPS are tracked live.",
+        step4Title: "Controlled Unloading & Digital Archive",
+        step4Desc: "At destination, grounding and pressure checks precede safe discharge, followed by digital ADR consignment archiving.",
+        contactEyebrow: "DISPATCH CENTER // CONTACT",
+        contactTitle: "Request a Shipment or Technical Quote",
+        contactSubtitle: "Share your UN number, hazard class, and route details—our DGSA and dispatch team will prepare a tailored quote within 2 hours.",
+        contactLocLabel: "Headquarters",
+        contactMailLabel: "Operations Email",
+        contactPhoneLabel: "24/7 Dispatch & Emergency Line",
+        formNameLabel: "Full Name / Contact Person",
+        formCompanyLabel: "Company Name",
+        formEmailLabel: "Corporate Email",
+        formServiceLabel: "Transport Mode & Class",
+        optAdr3: "ADR Road — Class 3 (Flammable Liquids)",
+        optAdr8: "ADR Road — Class 8 (Corrosive Substances)",
+        optAdr9: "ADR Road — Class 9 (Miscellaneous)",
+        optImdg: "IMDG Maritime — ISO Tank / Container",
+        formMessageLabel: "Route, UN Number & Cargo Details",
+        formNote: "All inquiries are processed under strict data privacy and ADR compliance.",
+        formSubmit: "Send Quote Request",
+        formSuccess: "Your inquiry has been received. Our operations and DGSA team will contact you shortly.",
+        footerSlogan: "“The gauge of safety, the start of the right route.”",
+        footerDesc: "Certified, telemetry-monitored corporate logistics solutions for ADR road and IMDG maritime dangerous goods transportation.",
+        footerNavTitle: "CORPORATE",
+        footerInfoTitle: "HEADQUARTERS & DISPATCH",
+        footerCopy: "© 2026 GÖSTERGEM GÜVENDE Dangerous Goods Logistics. All rights reserved."
+      }
+    };
+
+    function setLanguage(lang) {
+      document.documentElement.lang = lang;
+      const dict = translations[lang] || translations.tr;
+      document.querySelectorAll('[data-i18n]').forEach((el) => {
+        const key = el.getAttribute('data-i18n');
+        if (dict[key]) {
+          el.textContent = dict[key];
+        }
+      });
+
+      const btnTr = document.getElementById('lang-tr');
+      const btnEn = document.getElementById('lang-en');
+      if (lang === 'tr') {
+        btnTr.className = 'px-gutter-sm py-gutter-xs rounded-full font-label text-label-mono transition-colors duration-state-change ease-state-change bg-lime-signal text-on-lime-signal';
+        btnTr.setAttribute('aria-pressed', 'true');
+        btnEn.className = 'px-gutter-sm py-gutter-xs rounded-full font-label text-label-mono transition-colors duration-state-change ease-state-change text-on-obsidian hover:text-lime-signal';
+        btnEn.setAttribute('aria-pressed', 'false');
+      } else {
+        btnEn.className = 'px-gutter-sm py-gutter-xs rounded-full font-label text-label-mono transition-colors duration-state-change ease-state-change bg-lime-signal text-on-lime-signal';
+        btnEn.setAttribute('aria-pressed', 'true');
+        btnTr.className = 'px-gutter-sm py-gutter-xs rounded-full font-label text-label-mono transition-colors duration-state-change ease-state-change text-on-obsidian hover:text-lime-signal';
+        btnTr.setAttribute('aria-pressed', 'false');
+      }
+    }
+
+    function toggleMobileMenu() {
+      const menu = document.getElementById('mobile-menu');
+      const btn = document.getElementById('mobile-menu-btn');
+      const icon = document.getElementById('mobile-menu-icon');
+      const isHidden = menu.hasAttribute('hidden');
+      if (isHidden) {
+        menu.removeAttribute('hidden');
+        btn.setAttribute('aria-expanded', 'true');
+        icon.textContent = 'close';
+      } else {
+        menu.setAttribute('hidden', '');
+        btn.setAttribute('aria-expanded', 'false');
+        icon.textContent = 'menu';
+      }
+    }
+
+    function closeMobileMenu() {
+      const menu = document.getElementById('mobile-menu');
+      const btn = document.getElementById('mobile-menu-btn');
+      const icon = document.getElementById('mobile-menu-icon');
+      menu.setAttribute('hidden', '');
+      btn.setAttribute('aria-expanded', 'false');
+      icon.textContent = 'menu';
+    }
+
+    function handleQuoteSubmit(e) {
+      e.preventDefault();
+      const banner = document.getElementById('form-success');
+      banner.removeAttribute('hidden');
+      e.target.reset();
+    }
+  </script>
+
+
+</body></html>
